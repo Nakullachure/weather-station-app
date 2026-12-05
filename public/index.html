@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather Station System</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="card">
+    <h2>Weather Station Data Logger</h2>
+    <form action="/api/readings" method="POST">
+      <label>Station / City Name:</label>
+      <input type="text" name="station" placeholder="e.g., Pune Station 01" required />
+
+      <label>Temperature (°C):</label>
+      <input type="number" step="0.1" name="temperature" placeholder="e.g., 28.5" required />
+
+      <label>Humidity (%):</label>
+      <input type="number" name="humidity" placeholder="e.g., 65" required />
+
+      <label>Weather Condition:</label>
+      <select name="condition">
+        <option value="Clear">Clear</option>
+        <option value="Cloudy">Cloudy</option>
+        <option value="Rainy">Rainy</option>
+      </select>
+
+      <button type="submit">Submit Weather Reading</button>
+    </form>
+    <p><a href="/api/readings">View All Recorded Readings (JSON)</a></p>
+  </div>
+</body>
+</html>
